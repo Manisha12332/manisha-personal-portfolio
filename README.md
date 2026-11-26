@@ -1,5 +1,7 @@
 # Portfolio (React + Vite)
 
+**🔗 Live demo: [manisha-personal-portfolio.vercel.app](https://manisha-personal-portfolio.vercel.app/)**
+
 A dark, modern developer portfolio — fixed glass navbar, animated hero with count-up stats,
 skills grid, experience timeline, filterable projects, and a contact form. Design inspired by
 the reference layout (teal/sky accent system, Space Grotesk + Plus Jakarta Sans).
